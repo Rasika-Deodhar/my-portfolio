@@ -1,9 +1,0 @@
-.pf-app {
-  min-height: 100vh;
-  background: var(--bg);
-  color: var(--fg);
-}
-
-main {
-  padding-top: var(--nav-h);
-}

@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+# Single-page app: serve index.html for any route so client-side state works.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

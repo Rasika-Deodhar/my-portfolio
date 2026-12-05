@@ -1,60 +1,44 @@
-# Latest
+# my-portfolio — Interactive 3D Career Universe
 
-- New Look - Thanks to Claude Design and Claude Code!
+An immersive, single-page 3D portfolio for **Rasika Deodhar** (AI Engineer).
+Explore the career journey across four "worlds":
 
-# my-portfolio
+1. **Origin** — a 3D globe with the cities of the journey (Pune → Dublin → St. Cloud → St. Paul)
+2. **Skill Galaxy** — a spiral galaxy of skills grouped into six arms, plus certifications
+3. **Project System** — a solar system of shipped projects orbiting as planets
+4. **Signal Station** — a contact portal (email, LinkedIn, GitHub, phone, résumé)
 
-A portfolio website to describe myself and skills I possess and am eager to learn.
+> This 3D experience was originally prototyped in Google AI Studio and rebuilt
+> into this repository as the portfolio. The previous Create React App site
+> remains in git history on `main`.
 
-# Template Creation
+## Tech stack
 
-Created a template using [Canva](https://www.canva.com/) - [Rasika Deodhar](https://rasikadeodhar.my.canva.site/)
+- **Vite** + **React 19** + **TypeScript**
+- **Three.js** (globe, galaxy, solar system, procedural textures)
+- **Tailwind CSS v4** (UI overlays)
+- `d3-geo` + `topojson-client` + `world-atlas` for the globe's country outlines
+- `lucide-react` for icons
 
-Purchased domain name with [Netlify](https://www.netlify.com/) - [Rasika Deodhar](https://rasikadeodhar.com/)
+## Getting started
 
-# Getting Started with Create React App
+```bash
+npm install
+npm run dev      # dev server at http://localhost:3000
+npm run build    # production build → ./build
+npm run preview  # serve the production build locally
+npm run lint     # type-check (tsc --noEmit)
+```
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Controls
 
-## Available Scripts
+- Use the **Flight Path** slider or the **01–04** world buttons to travel.
+- Keys **1–4** jump to a world; **arrow keys** scrub the flight path.
+- Drag the canvas to look around; click markers/stars/planets for details.
+- **Reduce Motion** respects `prefers-reduced-motion`.
 
-In the project directory, you can run:
+## Deployment
 
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+Built with Vite to `./build`. A `netlify.toml` sets the build command,
+publish directory, and an SPA redirect. Custom domain:
+[rasikadeodhar.com](https://rasikadeodhar.com/).
